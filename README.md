@@ -2,6 +2,8 @@
 
 This project fetches trending video titles from YouTube, extracts keywords from those titles, and generates new video titles using predefined templates.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 ## Features
 
 - Fetch trending video titles from YouTube
